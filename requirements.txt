@@ -1,0 +1,7 @@
+azure-ai-documentintelligence
+azure-core
+azure-storage-blob
+PyPDF2
+pymupdf
+python-dotenv
+azure-ai-textanalytics
